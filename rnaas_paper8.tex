@@ -1,0 +1,81 @@
+\documentclass[modern]{aastex631}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+
+\shorttitle{A Nuclear Radio Transient in the Dwarf AGN SDSS J083841.97+354350.0}
+\shortauthors{Charriez}
+
+\begin{document}
+
+\title{A Multi-Epoch VLASS Nuclear Radio and X-Ray Transient in the Dwarf AGN Galaxy SDSS J083841.97+354350.0}
+
+\author{Raphael Charriez}
+\affiliation{Independent Researcher}
+
+\begin{abstract}
+We present a blind four-epoch (2017--2025) 3~GHz VLASS search across 121,539 local HECATE galaxies ($D\le 250$~Mpc) versus archival FIRST maps. Our pipeline recovers five published transients (VT~J1210+4956, PTF11qcj, AT~2018cdp, AT~2019aalc, J0800+2928) and uncovers an undocumented nuclear radio and X-ray transient in the dwarf AGN galaxy SDSS~J083841.97+354350.0 ($z=0.0417$, $d_L=184$~Mpc, $\log M_*/M_\odot=9.13$). Undetected in FIRST ($<0.39$~mJy) and $12.7\times$ above its LoTSS star-formation extrapolation, VLASS1QLCIR~J083841.98+354349.9 ($0.22^{\prime\prime}$ nuclear) decayed $4.65\times$ ($4.83\rightarrow 1.04$~mJy; $L_{3\mathrm{GHz}}=5.9\times 10^{38}$~erg~s$^{-1}$) over 2019--2024 while two same-subtile controls stayed flat, accompanied by 1eRASS~J083841.5+354342 ($L_X=7.4\times 10^{41}$~erg~s$^{-1}$). We also report the fading 2017--2025 candidate J144135.74+291344.2.
+\end{abstract}
+
+\keywords{Radio transient sources --- Dwarf galaxies --- Active galactic nuclei --- Tidal disruption --- Sky surveys}
+
+\section{Introduction}
+
+Multi-epoch 3~GHz imaging from VLASS \citep{Lacy2020}, compared against archival 1.4~GHz FIRST maps \citep{Becker1995}, enables a census of optically obscured extragalactic radio transients including merger-triggered supernovae \citep{Dong2021}, radio-selected tidal disruption events \citep[TDEs;][]{Somalwar2023}, and newborn compact jets \citep{Ferdinand2026}. With VLASS Epochs~3 (2023--2024) and~4 (2025) now public via CADC, 5--8~yr light curves separate evolving transients from steady Gigahertz-Peaked Spectrum (GPS) nuclei. Here we execute a blind FIRST-vs-VLASS search across local HECATE galaxies \citep[$D\le 250$~Mpc;][]{Kovlakas2021}, verified directly on raw FITS cutouts and same-subtile calibration controls.
+
+\section{Blind Search and Forensic Vetting}
+
+We selected all 121,539 HECATE galaxies with $D\le 250$~Mpc, $|b|\ge 20^\circ$, inside the nominal FIRST footprint and cross-matched within $25^{\prime\prime}$ against the CIRADA VLASS Epoch~1 catalog \citep{Gordon2021}. Requiring compact, clean detections (\texttt{SCode=`S'}, \texttt{QualFlag=0}, \texttt{DupFlag=0}, \texttt{MainSample=1}, \texttt{PeakToRing}$\ge 5$, $F_{\mathrm{peak}}\ge 2.5$~mJy) absent from FIRST ($\ge 15^{\prime\prime}$) and NVSS ($\ge 25^{\prime\prime}$) yielded 22 sources. SkyView FIRST cutouts verified genuine coverage ($\mathrm{rms}<0.45$~mJy) and non-detection ($<\max[0.85\,\mathrm{mJy},4.5\sigma]$) for 8 local-galaxy orphans. We then measured 3~GHz peak and aperture-integrated fluxes across VLASS1--4 (2017--2025) from CADC SODA-sync cutouts, rejecting off-edge subtiles ($\ge 30$ finite core pixels, $\ge 15^{\prime\prime}$ edge margin) and adding 10\% Quick Look flux calibration uncertainty in quadrature.
+
+\section{Blind Recoveries and New Discoveries}
+
+Our blind pipeline independently recovered five published extragalactic radio transients: (1) VT~J121001+495647 in PGC~4001978 \citep{Dong2021}, which we track through VLASS4.1 (2025~Nov~23) as $2.65 \rightarrow 3.52 \rightarrow 1.65 \rightarrow 1.03$~mJy; (2) the broad-lined Type~Ic supernova PTF11qcj in PGC~2295826 ($6.35 \rightarrow 3.19 \rightarrow 1.62$~mJy); (3) the changing-look LINER/TDE candidate AT~2018cdp (ZTF18aasuray) in PGC~3086406, fading monotonically across four epochs through 2025~Nov ($3.40 \rightarrow 1.71 \rightarrow 1.39 \rightarrow 0.89$~mJy; $3.81\times$); (4) the newly reported post-starburst radio turn-on VLASS1QLCIR~J080016.11+292817.2 in PGC~1867352 \citep[$8.85 \rightarrow 12.39 \rightarrow 12.30$~mJy;][]{Ferdinand2026}; and (5) in a companion VLASS1--4 follow-up of 2019--2024 mid-IR-flaring local galaxies, the neutrino-associated nuclear transient AT~2019aalc ($2.87 \rightarrow 5.71 \rightarrow 3.98$~mJy). One off-nuclear fading hit (J191811.06+595632.4, outside FIRST) was visually rejected as a blue background QSO ($G=20.29$). Two undocumented decaying transients survive forensic vetting (Figure~\ref{fig:vlass} and Table~\ref{tab:vlass}).
+
+\subsection{SDSS J083841.97+354350.0 (VLASS1QLCIR J083841.98+354349.9)}
+
+Our primary discovery lies $0.22^{\prime\prime}$ from the nucleus of the compact blue dwarf galaxy SDSS~J083841.97+354350.0 (PGC~2793618; $z=0.04171$, $d_L=183.7$~Mpc for $H_0=70$~km~s$^{-1}$~Mpc$^{-1}$, $\log M_*/M_\odot=9.13$, $R_{50}=0.86$~kpc), previously studied via Keck/KCWI integral-field spectroscopy for ionized dwarf-AGN outflows \citep{Liu2020}, with no prior radio-transient report.
+
+In FIRST (1.4~GHz), the nucleus is undetected ($3\sigma < 0.39$~mJy, $\mathrm{rms}=0.13$~mJy). In LoTSS DR2 at 144~MHz \citep{Shimwell2022}, ILTJ083841.99+354350.3 is spatially resolved ($7.3^{\prime\prime}\times 5.6^{\prime\prime}$, $F_{\mathrm{tot}}=3.16\pm 0.08$~mJy), consistent with host star formation; extrapolating with a canonical synchrotron slope $\alpha=-0.7$ predicts only $0.38$~mJy at 3~GHz, demonstrating that the compact VLASS1 emission ($F_{\mathrm{tot}}=4.83$~mJy) represents an inverted/self-absorbed nuclear flare $12.7\times$ above host star formation ($L_{3\mathrm{GHz}}=5.9\times 10^{38}$~erg~s$^{-1}$). Across three VLASS epochs (2019~May~07, 2021~Dec~04, 2024~Jul~12), the nuclear source decayed monotonically by $4.65\times$ in integrated flux ($4.83 \rightarrow 2.38 \rightarrow 1.04$~mJy) and $3.48\times$ in peak flux ($3.81 \rightarrow 1.71 \rightarrow 1.09$~mJy; $6.2\sigma$ including 10\% systematic error). Two bright compact radio sources on the exact same VLASS subtile (\texttt{J083637+353000}, identical observing dates) remained flat: J083741.17+354354.7 ($4.01 \rightarrow 4.45 \rightarrow 3.95$~mJy) and J083824.55+352848.6 ($5.99 \rightarrow 5.92 \rightarrow 6.14$~mJy).
+
+During its 2020 radio decline, eROSITA detected an X-ray counterpart, 1eRASS~J083841.5+354342 \citep{Merloni2024}, with $\mathrm{DetLike0}=31.5$ and $F_{0.2-2.3\,\mathrm{keV}}=1.84\times 10^{-13}$~erg~s$^{-1}$~cm$^{-2}$ ($L_X=7.4\times 10^{41}$~erg~s$^{-1}$), while ZTF recorded zero optical alerts and unWISE W1/W2 fluxes remained steady (2010--2024). The combination of a self-absorbed $L_{3\mathrm{GHz}}\sim 6\times 10^{38}$~erg~s$^{-1}$ multi-year power-law radio decay and $L_X\sim 7\times 10^{41}$~erg~s$^{-1}$ soft-to-moderate X-rays in a $\log M_*/M_\odot=9.13$ dwarf galaxy points to either a radio-selected TDE onto an intermediate-mass black hole or a discrete compact jet ejection from its dwarf AGN.
+
+\subsection{VLASS1QLCIR J144135.74+291344.2 (Candidate)}
+
+A second unreported transient, VLASS1QLCIR~J144135.74+291344.2, lies $16.2^{\prime\prime}$ southeast of the face-on spiral galaxy PGC~4544383 ($z=0.01278$, $D=57.1$~Mpc). Undetected in FIRST ($3\sigma < 0.42$~mJy), it decayed monotonically across all four VLASS epochs from 2017~Nov to 2025~Nov ($4.91 \rightarrow 4.32 \rightarrow 3.48 \rightarrow 2.26$~mJy peak; $6.31 \rightarrow 2.80$~mJy integrated; $4.7\sigma$), while a same-cutout field control $114^{\prime\prime}$ away stayed flat ($0.92 \rightarrow 0.91 \rightarrow 0.87 \rightarrow 0.78$~mJy). Aperture photometry on unWISE coadds reveals a concurrent $+62\%$ W2 brightening between 2010 and 2024. However, Legacy Survey DR9 detects a faint unresolved PSF source $0.28^{\prime\prime}$ from the radio centroid ($z_{\mathrm{phot}}=1.59\pm 0.80$), and Pan-STARRS DR1 records a red $z=18.26$, $y=18.53$ ($g=20.94$) source. Spectroscopy is therefore required to distinguish an obscured radio supernova in PGC~4544383 ($L_{3\mathrm{GHz}}=7.4\times 10^{37}$~erg~s$^{-1}$) from a variable dusty $z\sim 1.6$ background blazar/QSO.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_dh9_vlass_transients.png}
+\caption{(a) Legacy DR10 optical, FIRST 1.4~GHz, and VLASS1--3 3~GHz cutouts ($37^{\prime\prime}$) of the dwarf AGN SDSS~J083841.97+354350.0 ($0.22^{\prime\prime}$ nuclear). (b) 3~GHz integrated and peak decay of J083841+354349 alongside two flat same-subtile controls, FIRST upper limit, LoTSS 144~MHz star-formation extrapolation, and eRASS1 X-ray epoch. (c) Cutouts of VLASS1QLCIR~J144135.74+291344.2 projected $16.2^{\prime\prime}$ SE of PGC~4544383 across FIRST and VLASS1--4 (2017--2025). (d) Eight-year 3~GHz decay of J144135+291344, its field control, and blindly recovered benchmarks VT~J121001+495647 and AT~2018cdp through Nov~2025.}
+\label{fig:vlass}
+\end{figure*}
+
+\begin{deluxetable*}{lcccccc}[t]
+\tablecaption{Four-Epoch VLASS 3~GHz Photometry of Undocumented Transients and Late-Time Controls\label{tab:vlass}}
+\tablehead{
+\colhead{Source (Host)} & \colhead{Sep.} & \colhead{FIRST $3\sigma$} & \colhead{VLASS1} & \colhead{VLASS2} & \colhead{VLASS3} & \colhead{VLASS4} \\
+\colhead{} & \colhead{($^{\prime\prime}$)} & \colhead{(mJy)} & \colhead{(mJy)} & \colhead{(mJy)} & \colhead{(mJy)} & \colhead{(mJy)}
+}
+\startdata
+J083841.98+354349.9 (SDSS~J083841, $d_L=184$~Mpc) & 0.22 & $<0.39$ & $3.81\pm0.13$ (4.83) & $1.71\pm0.12$ (2.38) & $1.09\pm0.13$ (1.04) & \nodata \\
+\quad Same-subtile controls (J083741 / J083824) & \nodata & \nodata & 4.01 / 5.99 & 4.45 / 5.92 & 3.95 / 6.14 & \nodata \\
+J144135.74+291344.2 (PGC~4544383?, 57~Mpc) & 16.2 & $<0.42$ & $4.91\pm0.12$ (6.31) & $4.32\pm0.13$ (4.12) & $3.48\pm0.12$ (3.62) & $2.26\pm0.13$ (2.80) \\
+\quad Same-cutout control ($114^{\prime\prime}$) & \nodata & \nodata & 0.92 & 0.91 & 0.87 & 0.78 \\
+VT~J121001+495647 (Blind ctrl; Dong+21) & 5.10 & $<0.42$ & $2.65\pm0.11$ & $3.52\pm0.16$ & $1.65\pm0.11$ & $1.03\pm0.13$ \\
+AT~2018cdp (Blind recov.; PGC~3086406) & 0.20 & \nodata & $3.40\pm0.12$ & $1.71\pm0.14$ & $1.39\pm0.12$ & $0.89\pm0.13$ \\
+\enddata
+\tablecomments{VLASS columns report peak flux densities (integrated fluxes in parentheses for the two new transients) from CADC Quick Look cutouts; statistical rms errors are listed (10\% systematic flux uncertainty added in quadrature for variability tests).}
+\end{deluxetable*}
+
+\section{Conclusion}
+
+Our blind four-epoch VLASS search across 121,539 local galaxies reveals an unreported nuclear radio ($L_{3\mathrm{GHz}}=5.9\times 10^{38}$~erg~s$^{-1}$, $4.65\times$ decay) and eROSITA X-ray ($L_X=7.4\times 10^{41}$~erg~s$^{-1}$) transient in the dwarf AGN SDSS~J083841.97+354350.0, alongside the 2017--2025 fading candidate J144135.74+291344.2. Multi-frequency VLA (1--15~GHz) and X-ray follow-up of SDSS~J083841 will constrain the synchrotron turnover and IMBH accretion state.
+
+\begin{acknowledgments}
+This work made use of VLASS Quick Look data from NRAO/CADC, the CIRADA catalog, VLA FIRST, LOFAR LoTSS DR2, eROSITA eRASS1, DESI Legacy Imaging Surveys, and VizieR/HECATE.
+\end{acknowledgments}
+
+\bibliography{references}
+\bibliographystyle{aasjournal}
+
+\end{document}

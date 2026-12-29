@@ -1,0 +1,210 @@
+{
+  "survey": {
+    "hecate_galaxies_scanned": 121539,
+    "vlass1_orphan_hits": 22,
+    "first_verified_nondet": 8,
+    "blind_recoveries": [
+      "VT J121001+495647 (PGC 4001978, Dong+2021 Science)",
+      "PTF11qcj (PGC 2295826, Corsi+2014)",
+      "AT 2018cdp / ZTF18aasuray (PGC 3086406, Frederick+2019)",
+      "AT 2019aalc (CGCG 049-155, Track 9B MIR-radio control)",
+      "VLASS1QLCIR J080016.11+292817.2 (PGC 1867352, Ferdinand+2026 arXiv:2612.31539)"
+    ]
+  },
+  "j083841": {
+    "comp_name": "VLASS1QLCIR J083841.98+354349.9",
+    "host": "SDSS J083841.97+354350.0 / PGC 2793618",
+    "ra": 129.674917,
+    "dec": 35.730528,
+    "sep_as": 0.22,
+    "z": 0.04171,
+    "d_L_Mpc_H70": 183.7,
+    "d_hecate_Mpc": 172.4,
+    "logMstar": 9.13,
+    "first_peak_mJy": 0.62,
+    "first_rms_mJy": 0.13,
+    "first_3sig_mJy": 0.39,
+    "lotss_144MHz_ftot_mJy": 3.158,
+    "lotss_3GHz_sf_extrap_mJy": 0.38,
+    "erass1": {
+      "name": "1eRASS J083841.5+354342",
+      "detlike0": 31.47,
+      "flux_02_23": 1.838e-13,
+      "Lx_H70": 7.42e+41
+    },
+    "vlass_epochs": [
+      {
+        "ep": "VLASS1",
+        "date": "2019-05-07",
+        "peak_mJy": 3.808,
+        "ftot_mJy": 4.834,
+        "rms_mJy": 0.131,
+        "snr": 29.1,
+        "bmaj": 3.48,
+        "bmin": 2.31
+      },
+      {
+        "ep": "VLASS2",
+        "date": "2021-12-04",
+        "peak_mJy": 1.709,
+        "ftot_mJy": 2.379,
+        "rms_mJy": 0.119,
+        "snr": 14.4,
+        "bmaj": 3.04,
+        "bmin": 2.27
+      },
+      {
+        "ep": "VLASS3",
+        "date": "2024-07-12",
+        "peak_mJy": 1.094,
+        "ftot_mJy": 1.04,
+        "rms_mJy": 0.131,
+        "snr": 8.4,
+        "bmaj": 3.5,
+        "bmin": 2.21
+      }
+    ],
+    "subtile_controls": [
+      {
+        "name": "VLASS1QLCIR J083741.17+354354.7",
+        "sep_arcmin": 12.34,
+        "fluxes_mJy": [
+          4.01,
+          4.45,
+          3.95
+        ]
+      },
+      {
+        "name": "VLASS1QLCIR J083824.55+352848.6",
+        "sep_arcmin": 15.43,
+        "fluxes_mJy": [
+          5.99,
+          5.92,
+          6.14
+        ]
+      }
+    ]
+  },
+  "j144135": {
+    "comp_name": "VLASS1QLCIR J144135.74+291344.2",
+    "nearby_gal": "PGC 4544383 / SDSS J144134.67+291352.3",
+    "ra": 220.398917,
+    "dec": 29.228944,
+    "sep_as": 16.2,
+    "z_gal": 0.01278,
+    "d_gal_Mpc": 57.1,
+    "first_peak_mJy": 0.2,
+    "first_rms_mJy": 0.14,
+    "first_3sig_mJy": 0.42,
+    "vlass_epochs": [
+      {
+        "ep": "VLASS1",
+        "date": "2017-11-12",
+        "peak_mJy": 4.914,
+        "ftot_mJy": 6.306,
+        "rms_mJy": 0.117,
+        "snr": 42.0,
+        "bmaj": 2.81,
+        "bmin": 2.22
+      },
+      {
+        "ep": "VLASS2",
+        "date": "2020-09-23",
+        "peak_mJy": 4.32,
+        "ftot_mJy": 4.12,
+        "rms_mJy": 0.131,
+        "snr": 33.0,
+        "bmaj": 2.55,
+        "bmin": 2.35
+      },
+      {
+        "ep": "VLASS3",
+        "date": "2023-01-18",
+        "peak_mJy": 3.48,
+        "ftot_mJy": 3.617,
+        "rms_mJy": 0.118,
+        "snr": 29.6,
+        "bmaj": 2.72,
+        "bmin": 2.57
+      },
+      {
+        "ep": "VLASS4",
+        "date": "2025-11-26",
+        "peak_mJy": 2.262,
+        "ftot_mJy": 2.801,
+        "rms_mJy": 0.132,
+        "snr": 17.1,
+        "bmaj": 2.42,
+        "bmin": 2.39
+      }
+    ],
+    "field_control": {
+      "sep_as": 114.0,
+      "fluxes_mJy": [
+        0.92,
+        0.91,
+        0.87,
+        0.78
+      ]
+    },
+    "unwise_w2_flux": {
+      "allwise": 142.7,
+      "neo2": 175.3,
+      "neo4": 205.5,
+      "neo6": 218.1,
+      "neo11": 231.3
+    },
+    "legacy_dr9_caveat": {
+      "type": "PSF",
+      "sep_as": 0.28,
+      "zphot": 1.588,
+      "e_zphot": 0.798
+    }
+  },
+  "at2018cdp_vlass4": [
+    {
+      "ep": "VLASS1",
+      "obs_id": "VLASS1.1.T27t08.J113735+673000",
+      "ad_id": "nrao:VLASS/VLASS1.1.ql.T27t08.J113735+673000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+      "date": "2017-10-21",
+      "peak_mJy": 3.403,
+      "rms_mJy": 0.116,
+      "snr": 29.3,
+      "off_as": 0.4,
+      "p2r": 9.43
+    },
+    {
+      "ep": "VLASS2",
+      "obs_id": "VLASS2.1.T27t08.J113735+673000",
+      "ad_id": "nrao:VLASS/VLASS2.1.ql.T27t08.J113735+673000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+      "date": "2020-09-01",
+      "peak_mJy": 1.711,
+      "rms_mJy": 0.142,
+      "snr": 12.0,
+      "off_as": 0.42,
+      "p2r": 2.99
+    },
+    {
+      "ep": "VLASS3",
+      "obs_id": "VLASS3.1.T27t08.J113735+673000",
+      "ad_id": "nrao:VLASS/VLASS3.1.ql.T27t08.J113735+673000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+      "date": "2023-02-15",
+      "peak_mJy": 1.392,
+      "rms_mJy": 0.113,
+      "snr": 12.3,
+      "off_as": 0.35,
+      "p2r": 2.89
+    },
+    {
+      "ep": "VLASS4",
+      "obs_id": "VLASS4.1.T27t08.J113735+673000",
+      "ad_id": "nrao:VLASS/VLASS4.1.ql.T27t08.J113735+673000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+      "date": "2025-11-11",
+      "peak_mJy": 0.893,
+      "rms_mJy": 0.129,
+      "snr": 6.9,
+      "off_as": 0.7,
+      "p2r": 2.09
+    }
+  ]
+}
